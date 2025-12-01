@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tedee-com/tedee-mobile-sdk-ios",
       "state" : {
-        "revision" : "b4c1b03df99ac60460f336b164d0ca7d2378bddb",
-        "version" : "0.0.7"
+        "revision" : "8307b2b41dd553858358e95918cbe560594092e4",
+        "version" : "0.0.10"
       }
     }
   ],
