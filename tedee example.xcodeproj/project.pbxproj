@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		D33508202BAA0F34008FE2CA /* TedeeMobileSDK in Frameworks */ = {isa = PBXBuildFile; productRef = D335081F2BAA0F34008FE2CA /* TedeeMobileSDK */; };
+		010204062EDCEF7900C99DA8 /* TedeeMobileSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 010204052EDCEF7900C99DA8 /* TedeeMobileSDK */; };
 		D3B3746F2B8F5E1B00EDA7A5 /* tedee_exampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3B374682B8F5E1B00EDA7A5 /* tedee_exampleApp.swift */; };
 		D3B374702B8F5E1B00EDA7A5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D3B374692B8F5E1B00EDA7A5 /* Assets.xcassets */; };
 		D3B374712B8F5E1B00EDA7A5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D3B3746B2B8F5E1B00EDA7A5 /* Preview Assets.xcassets */; };
@@ -44,7 +44,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D33508202BAA0F34008FE2CA /* TedeeMobileSDK in Frameworks */,
+				010204062EDCEF7900C99DA8 /* TedeeMobileSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -106,7 +106,7 @@
 			);
 			name = "tedee example";
 			packageProductDependencies = (
-				D335081F2BAA0F34008FE2CA /* TedeeMobileSDK */,
+				010204052EDCEF7900C99DA8 /* TedeeMobileSDK */,
 			);
 			productName = TedeeLockTestApp;
 			productReference = D313E1CF2B8FB6EB0084DCA2 /* tedee example.app */;
@@ -120,7 +120,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1520;
-				LastUpgradeCheck = 1520;
+				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					D354BB862B861FF5003AF9E3 = {
 						CreatedOnToolsVersion = 15.2;
@@ -137,7 +137,7 @@
 			);
 			mainGroup = D354BB7E2B861FF5003AF9E3;
 			packageReferences = (
-				D335081E2BAA0F34008FE2CA /* XCRemoteSwiftPackageReference "tedee-mobile-sdk-ios" */,
+				010204042EDCEF7900C99DA8 /* XCRemoteSwiftPackageReference "tedee-mobile-sdk-ios" */,
 			);
 			productRefGroup = D354BB7E2B861FF5003AF9E3;
 			projectDirPath = "";
@@ -210,6 +210,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 44D3DF4M63;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -233,6 +234,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -273,6 +275,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 44D3DF4M63;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -289,6 +292,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -302,7 +306,6 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"tedee example/Preview Content\"";
-				DEVELOPMENT_TEAM = 272JBGZJ8C;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Bluetooth is required to make connection to tedee Lock";
@@ -316,7 +319,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = tedee.example;
+				PRODUCT_BUNDLE_IDENTIFIER = polanza.tedee.example;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -332,7 +335,6 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"tedee example/Preview Content\"";
-				DEVELOPMENT_TEAM = 272JBGZJ8C;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Bluetooth is required to make connection to tedee Lock";
@@ -346,7 +348,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = tedee.example;
+				PRODUCT_BUNDLE_IDENTIFIER = polanza.tedee.example;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -378,20 +380,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		D335081E2BAA0F34008FE2CA /* XCRemoteSwiftPackageReference "tedee-mobile-sdk-ios" */ = {
+		010204042EDCEF7900C99DA8 /* XCRemoteSwiftPackageReference "tedee-mobile-sdk-ios" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/tedee-com/tedee-mobile-sdk-ios";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.0.7;
+				minimumVersion = 0.0.10;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		D335081F2BAA0F34008FE2CA /* TedeeMobileSDK */ = {
+		010204052EDCEF7900C99DA8 /* TedeeMobileSDK */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = D335081E2BAA0F34008FE2CA /* XCRemoteSwiftPackageReference "tedee-mobile-sdk-ios" */;
+			package = 010204042EDCEF7900C99DA8 /* XCRemoteSwiftPackageReference "tedee-mobile-sdk-ios" */;
 			productName = TedeeMobileSDK;
 		};
 /* End XCSwiftPackageProductDependency section */

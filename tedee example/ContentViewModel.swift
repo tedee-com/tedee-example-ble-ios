@@ -131,8 +131,9 @@ final class ContentViewModel {
     }
     
     func configureStreams() {
+        // Stream di stato connessione
         Task { @MainActor in
-            for await status in TedeeLockManager.shared.connectionStatusStream {
+            for await status in await TedeeLockManager.shared.connectionStatusStream {
                 if self.serialNumber.serialNumber == status.serialNumber.serialNumber {
                     switch status.status {
                     case .connected:
@@ -154,8 +155,9 @@ final class ContentViewModel {
             }
         }
         
+        // Stream notifiche lock
         Task { @MainActor in
-            for await notification in TedeeLockManager.shared.notificationsStream {
+            for await notification in await TedeeLockManager.shared.notificationsStream {
                 if self.serialNumber.serialNumber == notification.serialNumber.serialNumber {
                     switch notification.notification {
                     case .lockState(let lockState):

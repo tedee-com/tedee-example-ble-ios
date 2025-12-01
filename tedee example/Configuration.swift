@@ -8,11 +8,11 @@
 import Foundation
 
 enum Configuration {
-    static let SerialNumber = ""
-    static let Certificate = ""
-    static let Expiration = ""
-    static let DevicePublicKey = ""
-    static let MobilePublicKey = ""
+    static let SerialNumber = "10530206-030484"
+    static let Certificate = "AQECAgECAwRpOfVSBAF/BQQAAAAABgQAAVF/BwRpK4kACARrDLyACQQAAKmCCgQABCwqCwgAAAGaobJvw35BBLWAiNXPABNL1/1xL2ipsWmMQqoIPlt3PQUso324HEF7g1dUN71cYcCvW0DJu+luXOeYwT1PqvG6s1TdP5WyjuR/RzBFAiEA0K5iL+PS752ElqVSAhU6d3EB9KGqHqtZ0lhle3wisSgCIC9DdqTQ8AYSXTgMHrvYr85r73r4L7SQx693HVGOQbN8"
+    static let Expiration = "2025-12-10T22:33:54.2024536Z"
+    static let DevicePublicKey = "BLhyajeIiKYRYEjnzELUAaZvAxcGXFmuXjwDm/2pmrbYNesFUTmitZloREirQdXZQ4ToaCAHPtg+f7ULfGgfjBw="
+    static let MobilePublicKey = "BLWAiNXPABNL1/1xL2ipsWmMQqoIPlt3PQUso324HEF7g1dUN71cYcCvW0DJu+luXOeYwT1PqvG6s1TdP5WyjuQ="
 }
 
 extension Configuration {
